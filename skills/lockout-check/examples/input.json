@@ -1,0 +1,5 @@
+{
+  "spec": "policy failed attempts 5",
+  "anchor": "failed attempts",
+  "draft": "Lock after failed attempts 5."
+}
